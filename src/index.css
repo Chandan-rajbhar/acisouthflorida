@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --aci-navy: #0F2942;
+    --aci-blue: #123D78;
+    --aci-slate: #4A5568;
+    --aci-cyan: #00A8E8;
+    --aci-teal: #14B8A6;
+    --aci-bg: #F5F7FA;
+    --aci-white: #FFFFFF;
+    --aci-text: #172B3A;
+    --aci-text-muted: #718096;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  }
+}
+
+/* Desktop outer canvas gradient matching reference */
+@media (min-width: 1024px) {
+  body {
+    overflow: hidden;
+    background: radial-gradient(circle at 20% 20%, #1b3b7a 0%, #12285c 40%, #1c1d54 75%, #0F2942 100%);
+  }
+}
+
+/* Ensure every screen inside the device frame shrinks properly for internal scroll */
+#aci-device-frame > * {
+  min-height: 0;
+}
+
+/* Clean internal scrolling inside app screen */
+.app-scroll {
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.app-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Safe area padding for mobile bottom nav */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+.pt-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}

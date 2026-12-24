@@ -1,0 +1,78 @@
+export const JOBS = [
+  {
+    id: 'job-1',
+    title: 'Senior Structural Concrete Engineer',
+    company: 'Coastal Structural Partners',
+    location: 'Miami-Dade',
+    city: 'Coral Gables, FL',
+    type: 'Full-time',
+    category: 'Structural Engineering',
+    salary: '$118,000 – $142,000',
+    posted: '2 days ago',
+    logoColor: 'bg-[#0F2942]',
+    description:
+      'Lead structural analysis and post-tensioned concrete design for coastal high-rise residential and mixed-use towers across Miami-Dade.',
+    requirements: [
+      'Florida PE license required (SI preferred)',
+      '7+ years reinforced & post-tensioned concrete design',
+      'Proficiency in ETABS, SAFE, and ACI 318-19/25',
+    ],
+  },
+  {
+    id: 'job-2',
+    title: 'Concrete Materials & QA/QC Manager',
+    company: 'Atlantic Ready-Mix & Aggregates',
+    location: 'Broward',
+    city: 'Fort Lauderdale, FL',
+    type: 'Full-time',
+    category: 'Materials & Testing',
+    salary: '$95,000 – $115,000',
+    posted: '4 days ago',
+    logoColor: 'bg-[#123D78]',
+    description:
+      'Oversee mix design submittals, FDOT plant certifications, and sustainability SCM optimization across 6 South Florida batch plants.',
+    requirements: [
+      'ACI Concrete Field & Strength Testing certifications',
+      '5+ years ready-mix concrete quality control',
+      'Knowledge of mass concrete thermal specifications',
+    ],
+  },
+  {
+    id: 'job-3',
+    title: 'Concrete Restoration Project Engineer',
+    company: 'Meridian Structural Forensics',
+    location: 'Palm Beach',
+    city: 'Boca Raton, FL',
+    type: 'Full-time',
+    category: 'Forensic & Repair',
+    salary: '$88,000 – $105,000',
+    posted: '1 week ago',
+    logoColor: 'bg-[#14B8A6]',
+    description:
+      'Conduct Florida Milestone structural inspections, prepare ACI 562 repair drawings, and perform field concrete condition assessments.',
+    requirements: [
+      'BS in Civil Engineering (EI or PE)',
+      'Experience with rebar scanning, GPR, and half-cell testing',
+      'Strong technical report writing skills',
+    ],
+  },
+  {
+    id: 'job-4',
+    title: 'Civil & Structural Engineering Intern (Summer)',
+    company: 'Gulfstream Heavy Civil',
+    location: 'Miami-Dade',
+    city: 'Doral, FL',
+    type: 'Internship',
+    category: 'Internship',
+    salary: '$26 – $30 / hr',
+    posted: '3 days ago',
+    logoColor: 'bg-[#00A8E8]',
+    description:
+      'Support bridge deck pours, shop drawing reviews, and field concrete testing alongside senior project engineers.',
+    requirements: [
+      'Enrolled in Civil Engineering (FIU, UM, or USF)',
+      'Interest in concrete construction and infrastructure',
+      'ACI Grade I certification is a plus',
+    ],
+  },
+]

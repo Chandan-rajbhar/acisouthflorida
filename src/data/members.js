@@ -1,0 +1,98 @@
+export const CURRENT_MEMBER = {
+  id: 'ACI-SFL-2026-4819',
+  name: 'Alina Alvarez, PE',
+  firstName: 'Alina',
+  email: 'alina.alvarez@coastalstruct.com',
+  phone: '(305) 555-0184',
+  category: 'Professional Member',
+  role: 'Senior Structural Engineer',
+  company: 'Coastal Structural Partners',
+  location: 'Miami-Dade, FL',
+  validUntil: 'December 31, 2026',
+  memberSince: '2019',
+  pdhEarned: 18.5,
+  pdhGoal: 24,
+  avatar:
+    'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80',
+}
+
+export const DIRECTORY_MEMBERS = [
+  {
+    id: 'mem-1',
+    name: 'Dr. Carlos Mendoza, PE, FACI',
+    profession: 'Civil Engineer',
+    category: 'Professional',
+    company: 'Coastal Infrastructure Group',
+    location: 'Miami-Dade',
+    phone: '(305) 555-0142',
+    email: 'cmendoza@coastalinfra.com',
+    specialty: 'Marine & High-Rise Concrete',
+    avatar:
+      'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80',
+  },
+  {
+    id: 'mem-2',
+    name: 'Sophia Alvarez, PE, SI',
+    profession: 'Civil Engineer',
+    category: 'Professional',
+    company: 'Meridian Structural Forensics',
+    location: 'Broward',
+    phone: '(954) 555-0191',
+    email: 'salvarez@meridianforensics.com',
+    specialty: 'ACI 562 & Milestone Inspections',
+    avatar:
+      'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80',
+  },
+  {
+    id: 'mem-3',
+    name: 'Marcus Vance, PE',
+    profession: 'Concrete Specialist',
+    category: 'Corporate Member',
+    company: 'Atlantic Ready-Mix & Aggregates',
+    location: 'Broward',
+    phone: '(954) 555-0118',
+    email: 'mvance@atlanticreadymix.com',
+    specialty: 'Mass Concrete & Low-Carbon Mixes',
+    avatar:
+      'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80',
+  },
+  {
+    id: 'mem-4',
+    name: 'David Morales',
+    profession: 'Contractor',
+    category: 'Corporate Member',
+    company: 'Suncoast Post-Tension & Shell',
+    location: 'Palm Beach',
+    phone: '(561) 555-0167',
+    email: 'dmorales@suncoastshell.com',
+    specialty: 'Post-Tensioned Slabs & Shoring',
+    avatar:
+      'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=80',
+  },
+  {
+    id: 'mem-5',
+    name: 'Rachel Chen, LEED AP',
+    profession: 'Concrete Specialist',
+    category: 'Sponsor',
+    company: 'Everglades Cement & Pozzolans',
+    location: 'Miami-Dade',
+    phone: '(305) 555-0179',
+    email: 'rchen@evergladescement.com',
+    specialty: 'Type IL & SCM Optimization',
+    avatar:
+      'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=300&q=80',
+  },
+  {
+    id: 'mem-6',
+    name: 'Liam O’Connor, PE',
+    profession: 'Contractor',
+    category: 'Industry Professional',
+    company: 'Gulfstream Heavy Civil',
+    location: 'Palm Beach',
+    phone: '(561) 555-0133',
+    email: 'loconnor@gulfstreamcivil.com',
+    specialty: 'Bridge Decks & FDOT Structures',
+    avatar:
+      'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80',
+  },
+]
